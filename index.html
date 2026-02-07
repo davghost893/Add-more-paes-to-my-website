@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Add pages to my Website</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Times New Roman", Times, serif;
+        }
+
+        .topnav {
+            background-color: rgb(0, 30, 139);
+            overflow: hidden;
+        }
+
+        .topnav a {
+            float: left;
+            color: rgb(220, 239, 245);
+            text-decoration: none;
+            padding: 14px 16px;
+            font-size: 17px;
+
+        }
+
+        .topnav a:hover {
+            background-color: bisque;
+            color: rgb(0, 0, 0);
+        }
+
+        .topnav a.active {
+            background-color: bisque;
+            color: rgb(139, 130, 0);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="topnav">
+        <a class="active" hef="#">Home</a>
+        <a href="#">About us</a>
+        <a href=>"Gallery"></a>
+        <a href=>"Contact us"</a>
+    </div>
+
+    <section>
+        <img src="" class="myslides" height="600px" width="100%">
+        <img src="" class="myslides" height="600px" width="100%">
+        <img src="" class="myslides" height="600px" width="100%">
+    </section>
+
+    <script>
+        var myindex = 0;
+        carousel();
+
+        function carousel() {
+            var i;
+            var x = document.getElementsByClassName("myslides");
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            myindex++;
+            if (myindex > x.length) { myindex = 1 }
+            x[myindex - 1].style.display = "block";
+            setTimeout(carousel, 2000);
+        }
+
+    </script>
+</body>
+
+</html>
